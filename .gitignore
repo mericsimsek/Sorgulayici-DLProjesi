@@ -1,0 +1,18 @@
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
+
+# Sanal ortam klasörleri (Yüklememelisin!)
+venv/
+env/
+.env
+
+# Çıktı resimleri ve data (Git'te yer kaplamasın)
+outputs/
+*.png
+*.jpg
+*.csv
+
+# IDE ayarları
+.vscode/
+.idea/
